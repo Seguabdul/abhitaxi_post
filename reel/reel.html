@@ -36,7 +36,16 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:T,'DejaVu Sans',sans
 .chips{position:absolute;left:60px;top:920px;width:520px;display:flex;flex-direction:column;gap:16px;align-items:flex-start}
 .chip{background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.4);padding:8px 24px;border-radius:40px;font-size:32px;font-weight:700}
 .min{position:absolute;left:60px;right:60px;top:1340px;text-align:center;background:#ffd34d;color:#1d1d1f;font-weight:800;font-size:40px;padding:16px 20px;border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,.3)}
-.road{position:absolute;left:0;top:1470px;width:1080px;height:260px}
+.road{position:absolute;left:0;top:1450px;width:1080px;height:360px}
+@keyframes driveoff{from{transform:translateX(0)}to{transform:translateX(900px)}}
+.walk{animation:walk 2s 3s linear both}@keyframes walk{from{transform:translateX(0)}to{transform:translateX(330px)}}
+.fadeboy{animation:fadeb .25s 5s both}@keyframes fadeb{from{opacity:1}to{opacity:0}}
+.legA,.legB,.arm,.wave{transform-box:fill-box;transform-origin:50% 0%}
+.legA{animation:swing .25s 3s 8 alternate both}.legB{animation:swing .25s 3.25s 7 alternate-reverse both}
+.arm{animation:swing .25s 3s 8 alternate-reverse both}
+.wave{transform-origin:50% 100%;animation:swing .3s 6.9s 6 alternate both}
+@keyframes swing{from{transform:rotate(-22deg)}to{transform:rotate(22deg)}}
+.home{animation:pophome .4s 6.6s both}@keyframes pophome{0%{opacity:0;transform:translateY(30px)}100%{opacity:1;transform:none}}
 /* scene 3 */
 .band{position:absolute;left:0;right:0;bottom:0;height:1060px;background:#fff;color:#1d1d1f;border-radius:56px 56px 0 0;padding:64px 60px 0}
 .feat{display:flex;flex-direction:column;gap:30px;font-size:46px;font-weight:800}
@@ -59,12 +68,14 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:T,'DejaVu Sans',sans
 <div class="s2"><div class="chips" id="chips"></div>
 <div class="badge a" style="animation:badge .8s 3.4s both,pulse 1.6s 4.4s 6 ease-in-out"><div class="p">₹15<sup>*</sup></div><div class="u">/ கி.மீ</div><div class="f">முதல் ஆரம்பம்</div></div>
 <div class="min a" style="animation:up .5s 4.4s both">* குறைந்தபட்சம் 130 கி.மீ கட்டணம்</div>
-<svg class="road" viewBox="0 0 1080 260">
- <path d="M0 260 L1080 260 L1080 140 Q760 110 540 140 Q300 175 0 150 Z" fill="rgba(0,0,0,.35)"/>
- <path d="M0 210 Q540 160 1080 190" stroke="#ffd34d" stroke-width="6" stroke-dasharray="26 18" fill="none" style="animation:dash .6s linear 25 both"/>
- <g style="animation:drive 2.2s 5s cubic-bezier(.2,.8,.3,1) both">
- <g transform="translate(330,50)">
-  <ellipse cx="190" cy="168" rx="190" ry="15" fill="rgba(0,0,0,.4)"/>
+<svg class="road" viewBox="0 0 1080 360">
+ <g class="a" style="animation:up .6s 2.6s both">
+ <path d="M0 360 L1080 360 L1080 240 Q760 228 540 246 Q300 262 0 244 Z" fill="rgba(0,0,0,.35)"/>
+ <path d="M0 305 Q540 280 1080 300" stroke="#ffd34d" stroke-width="6" stroke-dasharray="26 18" fill="none" style="animation:dash .6s linear 25 both"/>
+ <g id="scene"></g>
+ <g style="animation:driveoff 1.4s 5.4s cubic-bezier(.5,0,.8,.6) both">
+ <g transform="translate(330,75)">
+  <ellipse cx="205" cy="178" rx="200" ry="14" fill="rgba(0,0,0,.4)"/>
   <g transform="scale(1.12)">
   <path d="M10 118 Q10 92 40 88 L96 82 L150 44 Q162 36 180 36 L262 36 Q278 36 290 48 L326 84 L350 90 Q366 95 366 116 L366 128 L10 128 Z" fill="#fff"/>
   <path d="M112 82 L158 50 Q164 46 174 46 L214 46 L214 82 Z M226 46 L262 46 Q272 46 280 54 L306 82 L226 82 Z" fill="#cfe0f0"/>
@@ -76,6 +87,7 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:T,'DejaVu Sans',sans
   <rect x="190" y="22" width="44" height="16" rx="4" fill="#ffd34d"/><text x="212" y="35" font-family="DejaVu Sans" font-weight="bold" font-size="11" text-anchor="middle" fill="#1d1d1f">TAXI</text>
   </g>
  </g></g>
+ </g>
 </svg></div>
 <div class="band a" style="animation:up .7s 8s both">
  <div class="feat" id="feat"></div>
@@ -85,12 +97,14 @@ body{width:1080px;height:1920px;overflow:hidden;font-family:T,'DejaVu Sans',sans
   <div class="qrs a" style="animation:pop .6s 11.2s both"><div><img src="../assets/qr-android.png">Android</div><div><img src="../assets/qr-ios.png">iPhone</div></div>
  </div>
 </div>
+<script src="scenes.js"></script>
 <script>
 const C = window.CFG || {
  ribbon:"HOSTEL → HOME", kicker:"STUDENTS · கிறிஸ்துமஸ் லீவு!",
  headline:["ஹாஸ்டல் டு","நேரா <em>வீடு!</em>"],
  chips:["கோவை → நெல்லை","சென்னை → தஞ்சை","திருச்சி → கொச்சி"],
  features:["ரிட்டர்ன் கட்டணம் இல்லை","4 Friends · செலவு Share","App-ல ஈஸியா Book பண்ணுங்க"]};
+document.getElementById('scene').innerHTML=(window.SCENES||{})[C.scene||'student']||'';
 document.getElementById('ribbon').textContent=C.ribbon;
 document.getElementById('kicker').textContent=C.kicker;
 document.getElementById('headline').innerHTML=C.headline.map((l,i)=>`<div class="a" style="animation:up .6s ${1.1+i*.5}s both">${l}</div>`).join('');
