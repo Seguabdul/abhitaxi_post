@@ -3,6 +3,70 @@
 // Timing: character enters 3.0–5.0s, gets into taxi at 5.0s, arrival moment 6.7s.
 // Add a new key per theme (elderly, airport, ...) in the same flat style. Original characters only.
 window.SCENES = {
+breakdown: `
+ <style>
+  @keyframes puff{0%{opacity:0;transform:translate(0,0) scale(.5)}30%{opacity:.85}100%{opacity:0;transform:translate(-14px,-70px) scale(1.6)}}
+  .puff{transform-box:fill-box;transform-origin:50% 50%;animation:puff 1.2s linear 6 both}
+  @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:.25}}
+  .blink{animation:blink .5s 2.6s 10 both}
+ </style>
+ <!-- broken-down car, bonnet up, smoking -->
+ <g transform="translate(10,128) scale(.62)">
+  <ellipse cx="190" cy="190" rx="185" ry="12" fill="rgba(0,0,0,.35)"/>
+  <path d="M10 150 Q10 124 40 120 L96 114 L150 76 Q162 68 180 68 L262 68 Q278 68 290 80 L326 116 L350 122 Q366 127 366 148 L366 160 L10 160 Z" fill="#4f7cac"/>
+  <path d="M112 114 L158 82 Q164 78 174 78 L214 78 L214 114 Z M226 78 L262 78 Q272 78 280 86 L306 114 L226 114 Z" fill="#cfe0f0"/>
+  <path d="M300 118 L330 40 L366 46 L352 122 Z" fill="#3d6591"/>
+  <circle cx="92" cy="160" r="30" fill="#1d1d1f"/><circle cx="92" cy="160" r="12" fill="#bbb"/>
+  <circle cx="290" cy="160" r="30" fill="#1d1d1f"/><circle cx="290" cy="160" r="12" fill="#bbb"/>
+  <circle class="puff" cx="335" cy="70" r="22" fill="#d9d9d9"/>
+  <circle class="puff" style="animation-delay:.4s" cx="350" cy="60" r="18" fill="#c4c4c4"/>
+  <circle class="puff" style="animation-delay:.8s" cx="325" cy="55" r="16" fill="#e6e6e6"/>
+ </g>
+ <!-- warning triangle -->
+ <g class="blink" transform="translate(150,250)">
+  <path d="M0 0 L22 -40 L44 0 Z" fill="#ffd34d" stroke="#C8102E" stroke-width="5" stroke-linejoin="round"/>
+  <text x="22" y="-7" font-family="DejaVu Sans" font-weight="bold" font-size="22" fill="#1d1d1f" text-anchor="middle">!</text>
+ </g>
+ <!-- home -->
+ <g>
+  <path d="M800 140 L935 50 L1070 140 Z" fill="#8a3b2b"/>
+  <rect x="820" y="140" width="230" height="110" fill="#fff3d6"/>
+  <rect x="915" y="175" width="44" height="75" rx="4" fill="#C8102E"/>
+  <rect x="845" y="165" width="44" height="40" rx="4" fill="#7fb2e0"/><rect x="985" y="165" width="44" height="40" rx="4" fill="#7fb2e0"/>
+  <path d="M845 185 H889 M867 165 V205 M985 185 H1029 M1007 165 V205" stroke="#fff3d6" stroke-width="4"/>
+  <path d="M935 62 l6 12 13 2 -10 9 3 13 -12 -7 -12 7 3 -13 -10 -9 13 -2 Z" fill="#ffd34d"/>
+  <text x="935" y="128" font-family="T" font-weight="800" font-size="26" fill="#fff" text-anchor="middle">வீடு</text>
+ </g>
+ <!-- traveller with bag walks from broken car to taxi -->
+ <g class="walk"><g transform="translate(250,250)"><g class="fadeboy">
+  <g class="legA"><rect x="-10" y="-44" width="11" height="44" rx="4" fill="#3b3b44"/></g>
+  <g class="legB"><rect x="2" y="-44" width="11" height="44" rx="4" fill="#2b2b33"/></g>
+  <rect x="-21" y="-92" width="42" height="52" rx="12" fill="#2e9d6a"/>
+  <rect x="-34" y="-60" width="26" height="22" rx="5" fill="#8a5a2b"/>
+  <path d="M-28 -60 Q-21 -70 -14 -60" stroke="#5c3a18" stroke-width="3" fill="none"/>
+  <g class="arm"><rect x="12" y="-86" width="9" height="38" rx="4" fill="#8d5a34"/></g>
+  <circle cx="2" cy="-110" r="18" fill="#8d5a34"/>
+  <path d="M-16 -114 Q-14 -132 4 -130 Q20 -128 20 -114 Q10 -122 -16 -114 Z" fill="#1d1d1f"/>
+  <circle cx="10" cy="-110" r="2.5" fill="#1d1d1f"/>
+  <path d="M4 -102 Q11 -104 17 -101" stroke="#1d1d1f" stroke-width="3" fill="none"/>
+ </g></g></g>
+ <!-- arrives home, waving -->
+ <g class="home"><g transform="translate(985,250)">
+  <rect x="-10" y="-44" width="11" height="44" rx="4" fill="#3b3b44"/><rect x="2" y="-44" width="11" height="44" rx="4" fill="#2b2b33"/>
+  <rect x="-21" y="-92" width="42" height="52" rx="12" fill="#2e9d6a"/>
+  <g class="wave"><rect x="15" y="-124" width="9" height="38" rx="4" fill="#8d5a34"/></g>
+  <circle cx="0" cy="-110" r="18" fill="#8d5a34"/>
+  <path d="M-18 -114 Q-16 -132 0 -130 Q18 -128 18 -114 Q4 -122 -18 -114 Z" fill="#1d1d1f"/>
+  <circle cx="-6" cy="-110" r="2.5" fill="#1d1d1f"/><circle cx="6" cy="-110" r="2.5" fill="#1d1d1f"/>
+  <path d="M-7 -102 Q0 -104 7 -102" stroke="#1d1d1f" stroke-width="3" fill="none"/>
+  <path d="M-6 -99 Q0 -94 6 -99" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  <g transform="translate(-250,-205)">
+   <rect x="0" y="0" width="240" height="56" rx="28" fill="#fff"/>
+   <path d="M200 50 L235 80 L170 54 Z" fill="#fff"/>
+   <text x="120" y="36" font-family="T" font-weight="800" font-size="24" fill="#C8102E" text-anchor="middle">வீடு வந்தாச்சு!</text>
+  </g>
+ </g></g>
+`,
 student: `
  <!-- hostel -->
  <g>
