@@ -67,6 +67,74 @@ breakdown: `
   </g>
  </g></g>
 `,
+luggage: `
+ <!-- city apartment -->
+ <g>
+  <rect x="20" y="30" width="200" height="220" rx="6" fill="#e9d8b8"/>
+  <rect x="10" y="20" width="220" height="18" rx="4" fill="#5b4a8a"/>
+  <rect x="50" y="0" width="140" height="30" rx="6" fill="#1d1d1f"/>
+  <text x="120" y="22" font-family="DejaVu Sans" font-weight="bold" font-size="18" fill="#ffd34d" text-anchor="middle">CITY FLAT</text>
+  <g fill="#7fb2e0">
+   <rect x="40" y="58" width="36" height="30" rx="4"/><rect x="102" y="58" width="36" height="30" rx="4"/><rect x="164" y="58" width="36" height="30" rx="4"/>
+   <rect x="40" y="110" width="36" height="30" rx="4"/><rect x="164" y="110" width="36" height="30" rx="4"/>
+  </g>
+  <rect x="96" y="170" width="48" height="80" rx="4" fill="#6b3a1e"/>
+  <!-- christmas star -->
+  <path d="M120 112 l7 14 15 2 -11 10 3 15 -14 -8 -14 8 3 -15 -11 -10 15 -2 Z" fill="#ffd34d"/>
+ </g>
+ <!-- luggage pile waiting at the taxi boot (loaded at 5s) -->
+ <g class="fadeboy">
+  <rect x="262" y="180" width="54" height="70" rx="8" fill="#2a6fdb"/><rect x="278" y="170" width="22" height="12" rx="4" fill="none" stroke="#1d1d1f" stroke-width="4"/>
+  <path d="M272 195 H306 M272 215 H306 M272 235 H306" stroke="#1f55aa" stroke-width="3"/>
+  <rect x="268" y="138" width="42" height="34" rx="5" fill="#C8102E"/><path d="M268 155 H310 M289 138 V172" stroke="#ffd34d" stroke-width="5"/>
+  <path d="M289 138 q-12 -14 -18 -2 q8 6 18 2 q12 -14 18 -2 q-8 6 -18 2" fill="#ffd34d"/>
+ </g>
+ <!-- home -->
+ <g>
+  <path d="M800 140 L935 50 L1070 140 Z" fill="#8a3b2b"/>
+  <rect x="820" y="140" width="230" height="110" fill="#fff3d6"/>
+  <rect x="915" y="175" width="44" height="75" rx="4" fill="#C8102E"/>
+  <rect x="845" y="165" width="44" height="40" rx="4" fill="#7fb2e0"/><rect x="985" y="165" width="44" height="40" rx="4" fill="#7fb2e0"/>
+  <path d="M845 185 H889 M867 165 V205 M985 185 H1029 M1007 165 V205" stroke="#fff3d6" stroke-width="4"/>
+  <path d="M935 62 l6 12 13 2 -10 9 3 13 -12 -7 -12 7 3 -13 -10 -9 13 -2 Z" fill="#ffd34d"/>
+  <text x="935" y="128" font-family="T" font-weight="800" font-size="26" fill="#fff" text-anchor="middle">வீடு</text>
+ </g>
+ <!-- traveller pulling a big suitcase walks to taxi -->
+ <g class="walk"><g transform="translate(140,250)"><g class="fadeboy">
+  <!-- rolling suitcase behind -->
+  <rect x="-78" y="-62" width="46" height="62" rx="8" fill="#ffd34d" stroke="#b8860b" stroke-width="3"/>
+  <circle cx="-68" cy="2" r="5" fill="#1d1d1f"/><circle cx="-42" cy="2" r="5" fill="#1d1d1f"/>
+  <path d="M-38 -62 L-12 -76" stroke="#1d1d1f" stroke-width="4"/>
+  <g class="legA"><rect x="-10" y="-44" width="11" height="44" rx="4" fill="#3b3b44"/></g>
+  <g class="legB"><rect x="2" y="-44" width="11" height="44" rx="4" fill="#2b2b33"/></g>
+  <rect x="-21" y="-92" width="42" height="52" rx="12" fill="#e0742b"/>
+  <rect x="8" y="-74" width="26" height="30" rx="6" fill="#2e9d6a"/>
+  <path d="M-14 -90 L20 -74" stroke="#1f6e4a" stroke-width="4"/>
+  <g class="arm"><rect x="-20" y="-86" width="9" height="36" rx="4" fill="#8d5a34"/></g>
+  <circle cx="2" cy="-110" r="18" fill="#8d5a34"/>
+  <path d="M-16 -114 Q-14 -132 4 -130 Q20 -128 20 -114 Q10 -122 -16 -114 Z" fill="#1d1d1f"/>
+  <circle cx="10" cy="-110" r="2.5" fill="#1d1d1f"/>
+  <path d="M6 -101 Q11 -98 15 -102" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+ </g></g></g>
+ <!-- arrives home with all bags, waving -->
+ <g class="home"><g transform="translate(985,250)">
+  <rect x="-92" y="-62" width="46" height="62" rx="8" fill="#ffd34d" stroke="#b8860b" stroke-width="3"/>
+  <rect x="-148" y="-70" width="50" height="70" rx="8" fill="#2a6fdb"/>
+  <rect x="-140" y="-104" width="38" height="32" rx="5" fill="#C8102E"/><path d="M-140 -88 H-102 M-121 -104 V-72" stroke="#ffd34d" stroke-width="5"/>
+  <rect x="-10" y="-44" width="11" height="44" rx="4" fill="#3b3b44"/><rect x="2" y="-44" width="11" height="44" rx="4" fill="#2b2b33"/>
+  <rect x="-21" y="-92" width="42" height="52" rx="12" fill="#e0742b"/>
+  <g class="wave"><rect x="15" y="-124" width="9" height="38" rx="4" fill="#8d5a34"/></g>
+  <circle cx="0" cy="-110" r="18" fill="#8d5a34"/>
+  <path d="M-18 -114 Q-16 -132 0 -130 Q18 -128 18 -114 Q4 -122 -18 -114 Z" fill="#1d1d1f"/>
+  <circle cx="-6" cy="-110" r="2.5" fill="#1d1d1f"/><circle cx="6" cy="-110" r="2.5" fill="#1d1d1f"/>
+  <path d="M-6 -99 Q0 -94 6 -99" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  <g transform="translate(-410,-215)">
+   <rect x="0" y="0" width="400" height="56" rx="28" fill="#fff"/>
+   <path d="M360 50 L395 80 L330 54 Z" fill="#fff"/>
+   <text x="200" y="36" font-family="T" font-weight="800" font-size="24" fill="#C8102E" text-anchor="middle">எல்லா பையும் வந்தாச்சு!</text>
+  </g>
+ </g></g>
+`,
 student: `
  <!-- hostel -->
  <g>
