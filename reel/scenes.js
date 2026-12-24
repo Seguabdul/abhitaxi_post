@@ -3,6 +3,71 @@
 // Timing: character enters 3.0–5.0s, gets into taxi at 5.0s, arrival moment 6.7s.
 // Add a new key per theme (elderly, airport, ...) in the same flat style. Original characters only.
 window.SCENES = {
+carowner: `
+ <style>
+  @keyframes zz{0%{opacity:0;transform:translate(0,0) scale(.6)}30%{opacity:1}100%{opacity:0;transform:translate(18px,-50px) scale(1.3)}}
+  .zz{transform-box:fill-box;transform-origin:50% 50%;animation:zz 1.4s linear 4 both}
+ </style>
+ <!-- owner's own car parked at home, staying parked -->
+ <g>
+  <rect x="10" y="80" width="250" height="170" rx="6" fill="#efe1c6"/>
+  <path d="M0 86 L135 20 L270 86 Z" fill="#5b4a8a"/>
+  <rect x="150" y="150" width="40" height="100" rx="4" fill="#6b3a1e"/>
+  <rect x="40" y="110" width="40" height="34" rx="4" fill="#7fb2e0"/><path d="M40 127 H80 M60 110 V144" stroke="#efe1c6" stroke-width="4"/>
+  <path d="M135 34 l6 12 13 2 -10 9 3 13 -12 -7 -12 7 3 -13 -10 -9 13 -2 Z" fill="#ffd34d"/>
+ </g>
+ <g transform="translate(-6,176) scale(.4)">
+  <ellipse cx="190" cy="186" rx="185" ry="12" fill="rgba(0,0,0,.35)"/>
+  <path d="M10 150 Q10 124 40 120 L96 114 L150 76 Q162 68 180 68 L262 68 Q278 68 290 80 L326 116 L350 122 Q366 127 366 148 L366 160 L10 160 Z" fill="#4f7cac"/>
+  <path d="M112 114 L158 82 Q164 78 174 78 L214 78 L214 114 Z M226 78 L262 78 Q272 78 280 86 L306 114 L226 114 Z" fill="#cfe0f0"/>
+  <circle cx="92" cy="160" r="30" fill="#1d1d1f"/><circle cx="92" cy="160" r="12" fill="#bbb"/>
+  <circle cx="290" cy="160" r="30" fill="#1d1d1f"/><circle cx="290" cy="160" r="12" fill="#bbb"/>
+ </g>
+ <!-- tired Zzz above own car -->
+ <g font-family="DejaVu Sans" font-weight="bold" fill="#ffd34d">
+  <text class="zz" x="60" y="190" font-size="30">Z</text>
+  <text class="zz" style="animation-delay:.45s" x="85" y="175" font-size="24">z</text>
+  <text class="zz" style="animation-delay:.9s" x="105" y="165" font-size="20">z</text>
+ </g>
+ <!-- relative's home with Christmas star -->
+ <g>
+  <path d="M800 140 L935 50 L1070 140 Z" fill="#8a3b2b"/>
+  <rect x="820" y="140" width="230" height="110" fill="#fff3d6"/>
+  <rect x="915" y="175" width="44" height="75" rx="4" fill="#C8102E"/>
+  <rect x="845" y="165" width="44" height="40" rx="4" fill="#7fb2e0"/><rect x="985" y="165" width="44" height="40" rx="4" fill="#7fb2e0"/>
+  <path d="M845 185 H889 M867 165 V205 M985 185 H1029 M1007 165 V205" stroke="#fff3d6" stroke-width="4"/>
+  <path d="M935 62 l6 12 13 2 -10 9 3 13 -12 -7 -12 7 3 -13 -10 -9 13 -2 Z" fill="#ffd34d"/>
+  <text x="935" y="128" font-family="T" font-weight="800" font-size="26" fill="#fff" text-anchor="middle">வீடு</text>
+ </g>
+ <!-- car owner with keys walks from own car to taxi -->
+ <g class="walk"><g transform="translate(205,250)"><g class="fadeboy">
+  <g class="legA"><rect x="-10" y="-44" width="11" height="44" rx="4" fill="#2b3a55"/></g>
+  <g class="legB"><rect x="2" y="-44" width="11" height="44" rx="4" fill="#1f2b40"/></g>
+  <rect x="-21" y="-92" width="42" height="52" rx="12" fill="#f2f2f2"/>
+  <path d="M-21 -70 H21" stroke="#C8102E" stroke-width="4"/>
+  <g class="arm"><rect x="12" y="-86" width="9" height="38" rx="4" fill="#9a6438"/></g>
+  <circle cx="2" cy="-110" r="18" fill="#9a6438"/>
+  <path d="M-16 -114 Q-14 -132 4 -130 Q20 -128 20 -114 Q10 -122 -16 -114 Z" fill="#3a2a1e"/>
+  <path d="M-6 -95 Q4 -88 14 -95 L12 -92 Q4 -84 -4 -92 Z" fill="#3a2a1e"/>
+  <circle cx="10" cy="-111" r="2.5" fill="#1d1d1f"/>
+ </g></g></g>
+ <!-- arrives relaxed, waving -->
+ <g class="home"><g transform="translate(985,250)">
+  <rect x="-10" y="-44" width="11" height="44" rx="4" fill="#2b3a55"/><rect x="2" y="-44" width="11" height="44" rx="4" fill="#1f2b40"/>
+  <rect x="-21" y="-92" width="42" height="52" rx="12" fill="#f2f2f2"/>
+  <path d="M-21 -70 H21" stroke="#C8102E" stroke-width="4"/>
+  <g class="wave"><rect x="15" y="-124" width="9" height="38" rx="4" fill="#9a6438"/></g>
+  <circle cx="0" cy="-110" r="18" fill="#9a6438"/>
+  <path d="M-18 -114 Q-16 -132 0 -130 Q18 -128 18 -114 Q4 -122 -18 -114 Z" fill="#3a2a1e"/>
+  <circle cx="-6" cy="-112" r="2.5" fill="#1d1d1f"/><circle cx="6" cy="-112" r="2.5" fill="#1d1d1f"/>
+  <path d="M-8 -100 Q0 -92 8 -100" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  <g transform="translate(-330,-215)">
+   <rect x="0" y="0" width="320" height="56" rx="28" fill="#fff"/>
+   <path d="M280 50 L315 80 L250 54 Z" fill="#fff"/>
+   <text x="160" y="36" font-family="T" font-weight="800" font-size="24" fill="#C8102E" text-anchor="middle">ஜாலியா வந்தாச்சு!</text>
+  </g>
+ </g></g>
+`,
 breakdown: `
  <style>
   @keyframes puff{0%{opacity:0;transform:translate(0,0) scale(.5)}30%{opacity:.85}100%{opacity:0;transform:translate(-14px,-70px) scale(1.6)}}
