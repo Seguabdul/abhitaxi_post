@@ -200,6 +200,91 @@ luggage: `
   </g>
  </g></g>
 `,
+elderly: `
+ <!-- parents' own house (village style) -->
+ <g>
+  <rect x="20" y="110" width="230" height="140" rx="4" fill="#f6e7c8"/>
+  <path d="M5 116 L135 50 L265 116 Z" fill="#b5532f"/>
+  <path d="M5 116 L265 116" stroke="#7a3520" stroke-width="6"/>
+  <rect x="112" y="165" width="46" height="85" rx="4" fill="#6b3a1e"/>
+  <rect x="40" y="150" width="44" height="38" rx="4" fill="#7fb2e0"/><rect x="186" y="150" width="44" height="38" rx="4" fill="#7fb2e0"/>
+  <path d="M40 169 H84 M62 150 V188 M186 169 H230 M208 150 V188" stroke="#f6e7c8" stroke-width="4"/>
+  <path d="M100 250 Q135 238 170 250" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="4 5"/>
+ </g>
+ <!-- son's home with Christmas star -->
+ <g>
+  <path d="M800 140 L935 50 L1070 140 Z" fill="#2f6b4f"/>
+  <rect x="820" y="140" width="230" height="110" fill="#fff3d6"/>
+  <rect x="915" y="175" width="44" height="75" rx="4" fill="#C8102E"/>
+  <rect x="845" y="165" width="44" height="40" rx="4" fill="#7fb2e0"/><rect x="985" y="165" width="44" height="40" rx="4" fill="#7fb2e0"/>
+  <path d="M845 185 H889 M867 165 V205 M985 185 H1029 M1007 165 V205" stroke="#fff3d6" stroke-width="4"/>
+  <path d="M935 62 l6 12 13 2 -10 9 3 13 -12 -7 -12 7 3 -13 -10 -9 13 -2 Z" fill="#ffd34d"/>
+  <path d="M822 142 Q850 156 878 142 Q906 156 934 142 Q962 156 990 142 Q1018 156 1048 142" stroke="#ffd34d" stroke-width="3" fill="none"/>
+  <g fill="#ff5a5a"><circle cx="850" cy="150" r="4"/><circle cx="906" cy="150" r="4"/><circle cx="962" cy="150" r="4"/><circle cx="1018" cy="150" r="4"/></g>
+  <text x="935" y="128" font-family="T" font-weight="800" font-size="26" fill="#fff" text-anchor="middle">வீடு</text>
+ </g>
+ <!-- elderly couple walking to taxi -->
+ <g class="walk"><g class="fadeboy">
+  <!-- grandpa with walking stick -->
+  <g transform="translate(105,250)">
+   <g class="legA"><rect x="-10" y="-44" width="11" height="44" rx="4" fill="#f4f4f4"/></g>
+   <g class="legB"><rect x="2" y="-44" width="11" height="44" rx="4" fill="#e6e6e6"/></g>
+   <rect x="-16" y="-46" width="32" height="30" rx="4" fill="#fafafa"/>
+   <rect x="-20" y="-92" width="40" height="52" rx="12" fill="#e8c27a"/>
+   <path d="M-20 -60 H20" stroke="#b88a3a" stroke-width="3"/>
+   <g class="arm"><rect x="12" y="-86" width="9" height="38" rx="4" fill="#8a5a34"/></g>
+   <path d="M24 -50 L30 0" stroke="#6b3a1e" stroke-width="5" stroke-linecap="round"/>
+   <circle cx="2" cy="-110" r="18" fill="#8a5a34"/>
+   <path d="M-16 -112 Q-14 -130 4 -129 Q20 -128 20 -112 Q12 -120 -16 -112 Z" fill="#dcdcdc"/>
+   <path d="M-2 -100 Q6 -95 14 -100" stroke="#eee" stroke-width="4" fill="none"/>
+   <circle cx="10" cy="-111" r="5" fill="none" stroke="#1d1d1f" stroke-width="2"/>
+  </g>
+  <!-- grandma in saree -->
+  <g transform="translate(165,250)">
+   <g class="legA"><rect x="-8" y="-40" width="9" height="40" rx="4" fill="#7a4a2a"/></g>
+   <g class="legB"><rect x="2" y="-40" width="9" height="40" rx="4" fill="#6a3e22"/></g>
+   <path d="M-22 -86 Q-26 -40 -24 -12 L24 -12 Q26 -40 22 -86 Z" fill="#1f8a5b"/>
+   <path d="M-22 -86 L22 -40" stroke="#ffd34d" stroke-width="6"/>
+   <path d="M-24 -18 H24" stroke="#ffd34d" stroke-width="5"/>
+   <g class="arm"><rect x="12" y="-82" width="9" height="34" rx="4" fill="#8a5a34"/></g>
+   <circle cx="0" cy="-104" r="17" fill="#8a5a34"/>
+   <path d="M-17 -106 Q-15 -124 0 -123 Q16 -122 17 -106 Q6 -114 -17 -106 Z" fill="#cfcfcf"/>
+   <circle cx="-15" cy="-112" r="8" fill="#cfcfcf"/>
+   <circle cx="0" cy="-112" r="2" fill="#C8102E"/>
+   <circle cx="8" cy="-104" r="2.5" fill="#1d1d1f"/>
+   <path d="M3 -96 Q8 -93 12 -97" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+ </g></g>
+ <!-- couple arrives at son's home, waving -->
+ <g class="home">
+  <g transform="translate(905,250)">
+   <rect x="-10" y="-44" width="11" height="44" rx="4" fill="#f4f4f4"/><rect x="2" y="-44" width="11" height="44" rx="4" fill="#e6e6e6"/>
+   <rect x="-16" y="-46" width="32" height="30" rx="4" fill="#fafafa"/>
+   <rect x="-20" y="-92" width="40" height="52" rx="12" fill="#e8c27a"/>
+   <g class="wave"><rect x="15" y="-124" width="9" height="38" rx="4" fill="#8a5a34"/></g>
+   <circle cx="0" cy="-110" r="18" fill="#8a5a34"/>
+   <path d="M-18 -112 Q-16 -130 0 -129 Q18 -128 18 -112 Q4 -120 -18 -112 Z" fill="#dcdcdc"/>
+   <circle cx="-6" cy="-110" r="5" fill="none" stroke="#1d1d1f" stroke-width="2"/><circle cx="6" cy="-110" r="5" fill="none" stroke="#1d1d1f" stroke-width="2"/>
+   <path d="M-6 -99 Q0 -94 6 -99" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+  <g transform="translate(1000,250)">
+   <rect x="-8" y="-40" width="9" height="40" rx="4" fill="#7a4a2a"/><rect x="2" y="-40" width="9" height="40" rx="4" fill="#6a3e22"/>
+   <path d="M-22 -86 Q-26 -40 -24 -12 L24 -12 Q26 -40 22 -86 Z" fill="#1f8a5b"/>
+   <path d="M-22 -86 L22 -40" stroke="#ffd34d" stroke-width="6"/><path d="M-24 -18 H24" stroke="#ffd34d" stroke-width="5"/>
+   <g class="wave"><rect x="14" y="-118" width="9" height="34" rx="4" fill="#8a5a34"/></g>
+   <circle cx="0" cy="-104" r="17" fill="#8a5a34"/>
+   <path d="M-17 -106 Q-15 -124 0 -123 Q16 -122 17 -106 Q6 -114 -17 -106 Z" fill="#cfcfcf"/>
+   <circle cx="0" cy="-112" r="2" fill="#C8102E"/>
+   <circle cx="-6" cy="-104" r="2.5" fill="#1d1d1f"/><circle cx="6" cy="-104" r="2.5" fill="#1d1d1f"/>
+   <path d="M-5 -96 Q0 -92 5 -96" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+  <g transform="translate(600,40)">
+   <rect x="0" y="0" width="250" height="56" rx="28" fill="#fff"/>
+   <path d="M215 50 L260 80 L180 54 Z" fill="#fff"/>
+   <text x="125" y="37" font-family="T" font-weight="800" font-size="24" fill="#C8102E" text-anchor="middle">வந்துட்டோம்!</text>
+  </g>
+ </g>
+`,
 student: `
  <!-- hostel -->
  <g>
