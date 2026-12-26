@@ -3,6 +3,87 @@
 // Timing: character enters 3.0–5.0s, gets into taxi at 5.0s, arrival moment 6.7s.
 // Add a new key per theme (elderly, airport, ...) in the same flat style. Original characters only.
 window.SCENES = {
+hospital: `
+ <!-- family's house -->
+ <g>
+  <rect x="20" y="110" width="230" height="140" rx="4" fill="#f6e7c8"/>
+  <path d="M5 116 L135 50 L265 116 Z" fill="#4f7cac"/>
+  <path d="M5 116 L265 116" stroke="#2f5680" stroke-width="6"/>
+  <rect x="112" y="165" width="46" height="85" rx="4" fill="#6b3a1e"/>
+  <rect x="40" y="150" width="44" height="38" rx="4" fill="#7fb2e0"/><rect x="186" y="150" width="44" height="38" rx="4" fill="#7fb2e0"/>
+  <path d="M40 169 H84 M62 150 V188 M186 169 H230 M208 150 V188" stroke="#f6e7c8" stroke-width="4"/>
+ </g>
+ <!-- hospital building (generic, green plus) -->
+ <g>
+  <rect x="790" y="60" width="280" height="190" rx="6" fill="#f4f7fb"/>
+  <rect x="780" y="48" width="300" height="18" rx="4" fill="#2f7d6d"/>
+  <rect x="855" y="8" width="150" height="34" rx="6" fill="#1d1d1f"/>
+  <text x="930" y="32" font-family="DejaVu Sans" font-weight="bold" font-size="18" fill="#ffd34d" text-anchor="middle">HOSPITAL</text>
+  <rect x="918" y="78" width="24" height="64" rx="4" fill="#1fa37a"/><rect x="898" y="98" width="64" height="24" rx="4" fill="#1fa37a"/>
+  <g fill="#9cc8ee">
+   <rect x="810" y="80" width="54" height="34" rx="4"/><rect x="996" y="80" width="54" height="34" rx="4"/>
+   <rect x="810" y="150" width="54" height="34" rx="4"/><rect x="996" y="150" width="54" height="34" rx="4"/>
+  </g>
+  <rect x="900" y="170" width="60" height="80" rx="4" fill="#7fb2e0"/><path d="M930 170 V250" stroke="#f4f7fb" stroke-width="4"/>
+ </g>
+ <!-- son helping mother walk to taxi -->
+ <g class="walk"><g class="fadeboy">
+  <!-- mother in saree -->
+  <g transform="translate(100,250)">
+   <g class="legA"><rect x="-8" y="-40" width="9" height="40" rx="4" fill="#7a4a2a"/></g>
+   <g class="legB"><rect x="2" y="-40" width="9" height="40" rx="4" fill="#6a3e22"/></g>
+   <path d="M-22 -86 Q-26 -40 -24 -12 L24 -12 Q26 -40 22 -86 Z" fill="#8a3ea8"/>
+   <path d="M-22 -86 L22 -40" stroke="#ffd34d" stroke-width="6"/>
+   <path d="M-24 -18 H24" stroke="#ffd34d" stroke-width="5"/>
+   <rect x="14" y="-80" width="40" height="9" rx="4" fill="#8a5a34"/>
+   <circle cx="0" cy="-104" r="17" fill="#8a5a34"/>
+   <path d="M-17 -106 Q-15 -124 0 -123 Q16 -122 17 -106 Q6 -114 -17 -106 Z" fill="#cfcfcf"/>
+   <circle cx="-15" cy="-112" r="8" fill="#cfcfcf"/>
+   <circle cx="0" cy="-112" r="2" fill="#C8102E"/>
+   <circle cx="8" cy="-104" r="2.5" fill="#1d1d1f"/>
+   <path d="M3 -96 Q8 -93 12 -97" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+  <!-- son holding her arm, carrying a file -->
+  <g transform="translate(165,250)">
+   <g class="legA"><rect x="-10" y="-44" width="11" height="44" rx="4" fill="#2b2b33"/></g>
+   <g class="legB"><rect x="2" y="-44" width="11" height="44" rx="4" fill="#1d1d1f"/></g>
+   <rect x="-20" y="-96" width="40" height="56" rx="12" fill="#2f9e8f"/>
+   <g class="arm"><rect x="12" y="-90" width="9" height="38" rx="4" fill="#a0673d"/></g>
+   <rect x="18" y="-60" width="26" height="32" rx="3" fill="#ffd34d"/><path d="M24 -50 H38 M24 -42 H38" stroke="#b8860b" stroke-width="3"/>
+   <circle cx="2" cy="-114" r="18" fill="#a0673d"/>
+   <path d="M-16 -118 Q-14 -136 4 -134 Q20 -132 20 -118 Q10 -126 -16 -118 Z" fill="#1d1d1f"/>
+   <circle cx="10" cy="-114" r="2.5" fill="#1d1d1f"/>
+   <path d="M5 -104 Q10 -101 15 -105" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+ </g></g>
+ <!-- arrival at hospital, waving -->
+ <g class="home">
+  <g transform="translate(845,250)">
+   <rect x="-8" y="-40" width="9" height="40" rx="4" fill="#7a4a2a"/><rect x="2" y="-40" width="9" height="40" rx="4" fill="#6a3e22"/>
+   <path d="M-22 -86 Q-26 -40 -24 -12 L24 -12 Q26 -40 22 -86 Z" fill="#8a3ea8"/>
+   <path d="M-22 -86 L22 -40" stroke="#ffd34d" stroke-width="6"/><path d="M-24 -18 H24" stroke="#ffd34d" stroke-width="5"/>
+   <circle cx="0" cy="-104" r="17" fill="#8a5a34"/>
+   <path d="M-17 -106 Q-15 -124 0 -123 Q16 -122 17 -106 Q6 -114 -17 -106 Z" fill="#cfcfcf"/>
+   <circle cx="0" cy="-112" r="2" fill="#C8102E"/>
+   <circle cx="-6" cy="-104" r="2.5" fill="#1d1d1f"/><circle cx="6" cy="-104" r="2.5" fill="#1d1d1f"/>
+   <path d="M-5 -96 Q0 -92 5 -96" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+  <g transform="translate(1020,250)">
+   <rect x="-10" y="-44" width="11" height="44" rx="4" fill="#2b2b33"/><rect x="2" y="-44" width="11" height="44" rx="4" fill="#1d1d1f"/>
+   <rect x="-20" y="-96" width="40" height="56" rx="12" fill="#2f9e8f"/>
+   <g class="wave"><rect x="15" y="-128" width="9" height="38" rx="4" fill="#a0673d"/></g>
+   <circle cx="0" cy="-114" r="18" fill="#a0673d"/>
+   <path d="M-18 -118 Q-16 -136 0 -134 Q18 -132 18 -118 Q4 -126 -18 -118 Z" fill="#1d1d1f"/>
+   <circle cx="-6" cy="-114" r="2.5" fill="#1d1d1f"/><circle cx="6" cy="-114" r="2.5" fill="#1d1d1f"/>
+   <path d="M-6 -105 Q0 -100 6 -105" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+  <g transform="translate(420,40)">
+   <rect x="0" y="0" width="340" height="56" rx="28" fill="#fff"/>
+   <path d="M290 50 L350 80 L250 54 Z" fill="#fff"/>
+   <text x="170" y="37" font-family="T" font-weight="800" font-size="23" fill="#C8102E" text-anchor="middle" textLength="300" lengthAdjust="spacingAndGlyphs">நேரத்துல வந்தாச்சு!</text>
+  </g>
+ </g>
+`,
 carowner: `
  <style>
   @keyframes zz{0%{opacity:0;transform:translate(0,0) scale(.6)}30%{opacity:1}100%{opacity:0;transform:translate(18px,-50px) scale(1.3)}}
