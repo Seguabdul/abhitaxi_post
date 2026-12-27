@@ -3,6 +3,62 @@
 // Timing: character enters 3.0–5.0s, gets into taxi at 5.0s, arrival moment 6.7s.
 // Add a new key per theme (elderly, airport, ...) in the same flat style. Original characters only.
 window.SCENES = {
+village: `
+ <!-- empty village bus stop: no bus -->
+ <g>
+  <rect x="40" y="120" width="12" height="130" fill="#5a5a66"/><rect x="238" y="120" width="12" height="130" fill="#5a5a66"/>
+  <path d="M20 122 L270 122 L250 96 L40 96 Z" fill="#2f7d6d"/>
+  <rect x="60" y="200" width="170" height="14" rx="4" fill="#8a5a34"/><rect x="70" y="214" width="8" height="36" fill="#6b3a1e"/><rect x="212" y="214" width="8" height="36" fill="#6b3a1e"/>
+  <rect x="62" y="20" width="166" height="64" rx="8" fill="#1d1d1f"/>
+  <text x="145" y="46" font-family="DejaVu Sans" font-weight="bold" font-size="20" fill="#ffd34d" text-anchor="middle">BUS STOP</text>
+  <text x="145" y="74" font-family="T" font-weight="800" font-size="20" fill="#fff" text-anchor="middle">பஸ் இல்லை!</text>
+  <rect x="140" y="84" width="10" height="12" fill="#5a5a66"/>
+  <circle cx="275" cy="60" r="26" fill="#fff"/><circle cx="275" cy="60" r="21" fill="none" stroke="#1d1d1f" stroke-width="3"/>
+  <path d="M275 60 V44 M275 60 L287 66" stroke="#C8102E" stroke-width="4" stroke-linecap="round"/>
+ </g>
+ <!-- village home with coconut tree -->
+ <g>
+  <rect x="1046" y="60" width="12" height="190" fill="#6b3a1e"/>
+  <path d="M1052 64 q-50 -10 -74 20 M1052 64 q-30 -40 -70 -34 M1052 64 q20 -38 28 -40" stroke="#2f8f4e" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <circle cx="1046" cy="74" r="7" fill="#8a5a34"/><circle cx="1058" cy="76" r="7" fill="#8a5a34"/>
+  <path d="M790 150 L905 78 L1020 150 Z" fill="#b5651d"/>
+  <path d="M790 150 L1020 150" stroke="#7a3e12" stroke-width="6"/>
+  <rect x="805" y="150" width="200" height="100" fill="#fff3d6"/>
+  <rect x="884" y="178" width="42" height="72" rx="4" fill="#2f7d6d"/>
+  <rect x="824" y="172" width="40" height="36" rx="4" fill="#7fb2e0"/><rect x="946" y="172" width="40" height="36" rx="4" fill="#7fb2e0"/>
+  <path d="M824 190 H864 M844 172 V208 M946 190 H986 M966 172 V208" stroke="#fff3d6" stroke-width="4"/>
+  <path d="M884 178 H926" stroke="#ffd34d" stroke-width="6" stroke-dasharray="6 4"/>
+  <text x="905" y="138" font-family="T" font-weight="800" font-size="24" fill="#fff" text-anchor="middle">ஊர்</text>
+ </g>
+ <!-- man with shoulder bag walking from bus stop to taxi -->
+ <g class="walk"><g transform="translate(150,250)"><g class="fadeboy">
+  <g class="legA"><rect x="-10" y="-44" width="11" height="44" rx="4" fill="#f2f2f2"/></g>
+  <g class="legB"><rect x="2" y="-44" width="11" height="44" rx="4" fill="#e2e2e2"/></g>
+  <rect x="-20" y="-94" width="40" height="54" rx="12" fill="#e0752d"/>
+  <path d="M-14 -92 L18 -52" stroke="#6b3a1e" stroke-width="5"/>
+  <rect x="10" y="-60" width="26" height="24" rx="5" fill="#8a5a34"/>
+  <g class="arm"><rect x="-22" y="-88" width="9" height="38" rx="4" fill="#9a6238"/></g>
+  <circle cx="2" cy="-112" r="18" fill="#9a6238"/>
+  <path d="M-16 -116 Q-14 -134 4 -132 Q20 -130 20 -116 Q10 -124 -16 -116 Z" fill="#1d1d1f"/>
+  <path d="M4 -100 Q12 -98 18 -101" stroke="#1d1d1f" stroke-width="4" fill="none"/>
+  <circle cx="10" cy="-114" r="2.5" fill="#1d1d1f"/>
+ </g></g></g>
+ <!-- arrival at village home, waving -->
+ <g class="home"><g transform="translate(905,250)">
+  <rect x="-10" y="-44" width="11" height="44" rx="4" fill="#f2f2f2"/><rect x="2" y="-44" width="11" height="44" rx="4" fill="#e2e2e2"/>
+  <rect x="-20" y="-94" width="40" height="54" rx="12" fill="#e0752d"/>
+  <g class="wave"><rect x="14" y="-128" width="9" height="38" rx="4" fill="#9a6238"/></g>
+  <circle cx="0" cy="-112" r="18" fill="#9a6238"/>
+  <path d="M-18 -116 Q-16 -134 0 -132 Q18 -130 18 -116 Q4 -124 -18 -116 Z" fill="#1d1d1f"/>
+  <circle cx="-6" cy="-112" r="2.5" fill="#1d1d1f"/><circle cx="6" cy="-112" r="2.5" fill="#1d1d1f"/>
+  <path d="M-6 -102 Q0 -97 6 -102" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  <g transform="translate(-300,-215)">
+   <rect x="0" y="0" width="250" height="56" rx="28" fill="#fff"/>
+   <path d="M210 50 L250 82 L180 54 Z" fill="#fff"/>
+   <text x="125" y="37" font-family="T" font-weight="800" font-size="24" fill="#C8102E" text-anchor="middle">ஊர் வந்தாச்சு!</text>
+  </g>
+ </g></g>
+`,
 hospital: `
  <!-- family's house -->
  <g>
