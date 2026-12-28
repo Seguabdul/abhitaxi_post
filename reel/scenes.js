@@ -3,6 +3,104 @@
 // Timing: character enters 3.0–5.0s, gets into taxi at 5.0s, arrival moment 6.7s.
 // Add a new key per theme (elderly, airport, ...) in the same flat style. Original characters only.
 window.SCENES = {
+group4: `
+ <!-- city apartment where friends meet -->
+ <g>
+  <rect x="30" y="30" width="200" height="220" rx="6" fill="#e9dcc4"/>
+  <rect x="20" y="20" width="220" height="16" rx="4" fill="#5a5a66"/>
+  <g fill="#7fb2e0">
+   <rect x="50" y="55" width="36" height="30" rx="4"/><rect x="112" y="55" width="36" height="30" rx="4"/><rect x="174" y="55" width="36" height="30" rx="4"/>
+   <rect x="50" y="105" width="36" height="30" rx="4"/><rect x="112" y="105" width="36" height="30" rx="4"/><rect x="174" y="105" width="36" height="30" rx="4"/>
+  </g>
+  <rect x="105" y="170" width="50" height="80" rx="4" fill="#6b3a1e"/>
+  <path d="M40 160 Q80 175 120 160 Q160 175 220 160" stroke="#ffd34d" stroke-width="3" fill="none"/>
+  <g fill="#ff5a5a"><circle cx="60" cy="166" r="4"/><circle cx="100" cy="168" r="4"/><circle cx="160" cy="168" r="4"/><circle cx="200" cy="166" r="4"/></g>
+ </g>
+ <!-- hill station destination -->
+ <g>
+  <path d="M770 250 L880 95 L960 190 L1010 120 L1080 210 L1080 250 Z" fill="#2f6b4f"/>
+  <path d="M880 95 L860 124 L880 118 L900 126 Z M1010 120 L996 140 L1010 136 L1024 142 Z" fill="#fff"/>
+  <g fill="#1f5a3e"><path d="M800 250 L815 200 L830 250 Z"/><path d="M1040 250 L1055 196 L1070 250 Z"/></g>
+  <rect x="955" y="40" width="110" height="42" rx="8" fill="#1d1d1f"/>
+  <text x="1010" y="70" font-family="T" font-weight="800" font-size="22" fill="#ffd34d" text-anchor="middle">மலை ட்ரிப்</text>
+  <path d="M790 60 l4 -10 4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 Z M900 30 l3 -7 3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 Z" fill="#ffd34d"/>
+ </g>
+ <!-- four friends walking to the taxi -->
+ <g class="walk"><g class="fadeboy">
+  <g transform="translate(60,250)">
+   <g class="legA"><rect x="-9" y="-40" width="9" height="40" rx="4" fill="#1d1d1f"/></g><g class="legB"><rect x="2" y="-40" width="9" height="40" rx="4" fill="#1d1d1f"/></g>
+   <rect x="-18" y="-84" width="36" height="48" rx="11" fill="#2a6fdb"/>
+   <g class="arm"><rect x="11" y="-82" width="8" height="34" rx="4" fill="#a0673d"/></g>
+   <circle cx="0" cy="-100" r="16" fill="#a0673d"/>
+   <path d="M-16 -104 Q-14 -121 2 -119 Q17 -118 17 -104 Q8 -112 -16 -104 Z" fill="#1d1d1f"/>
+   <circle cx="8" cy="-100" r="2.5" fill="#1d1d1f"/><path d="M4 -92 Q9 -89 13 -93" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+  <g transform="translate(108,250)">
+   <g class="legA"><rect x="-9" y="-40" width="9" height="40" rx="4" fill="#3a3a46"/></g><g class="legB"><rect x="2" y="-40" width="9" height="40" rx="4" fill="#3a3a46"/></g>
+   <rect x="-18" y="-84" width="36" height="48" rx="11" fill="#1f8a5b"/><rect x="-34" y="-80" width="18" height="34" rx="6" fill="#ffd34d"/>
+   <g class="arm"><rect x="11" y="-82" width="8" height="34" rx="4" fill="#8a5a34"/></g>
+   <circle cx="0" cy="-100" r="16" fill="#8a5a34"/>
+   <path d="M-16 -104 Q-14 -121 2 -119 Q17 -118 17 -104 Q8 -112 -16 -104 Z" fill="#2b1a10"/>
+   <circle cx="8" cy="-100" r="2.5" fill="#1d1d1f"/><path d="M4 -92 Q9 -89 13 -93" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+  <g transform="translate(156,250)">
+   <g class="legA"><rect x="-9" y="-40" width="9" height="40" rx="4" fill="#24303f"/></g><g class="legB"><rect x="2" y="-40" width="9" height="40" rx="4" fill="#24303f"/></g>
+   <rect x="-18" y="-84" width="36" height="48" rx="11" fill="#ffd34d"/>
+   <g class="arm"><rect x="11" y="-82" width="8" height="34" rx="4" fill="#b07848"/></g>
+   <circle cx="0" cy="-100" r="16" fill="#b07848"/>
+   <path d="M-16 -104 Q-14 -121 2 -119 Q17 -118 17 -104 Q8 -112 -16 -104 Z" fill="#1d1d1f"/>
+   <circle cx="8" cy="-100" r="2.5" fill="#1d1d1f"/><path d="M4 -92 Q9 -89 13 -93" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+  <g transform="translate(204,250)">
+   <g class="legA"><rect x="-9" y="-40" width="9" height="40" rx="4" fill="#1d1d1f"/></g><g class="legB"><rect x="2" y="-40" width="9" height="40" rx="4" fill="#1d1d1f"/></g>
+   <rect x="-18" y="-84" width="36" height="48" rx="11" fill="#9b3fc2"/><rect x="-32" y="-60" width="16" height="22" rx="4" fill="#C8102E"/>
+   <g class="arm"><rect x="11" y="-82" width="8" height="34" rx="4" fill="#7a4a2a"/></g>
+   <circle cx="0" cy="-100" r="16" fill="#7a4a2a"/>
+   <path d="M-16 -104 Q-14 -121 2 -119 Q17 -118 17 -104 Q8 -112 -16 -104 Z" fill="#2b1a10"/>
+   <circle cx="8" cy="-100" r="2.5" fill="#1d1d1f"/><path d="M4 -92 Q9 -89 13 -93" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+ </g></g>
+ <!-- friends arrive at the hills, waving -->
+ <g class="home">
+  <g transform="translate(850,250)">
+   <rect x="-9" y="-40" width="9" height="40" rx="4" fill="#1d1d1f"/><rect x="2" y="-40" width="9" height="40" rx="4" fill="#1d1d1f"/>
+   <rect x="-18" y="-84" width="36" height="48" rx="11" fill="#2a6fdb"/>
+   <g class="wave"><rect x="11" y="-118" width="8" height="34" rx="4" fill="#a0673d"/></g>
+   <circle cx="0" cy="-100" r="16" fill="#a0673d"/>
+   <path d="M-16 -104 Q-14 -121 2 -119 Q17 -118 17 -104 Q8 -112 -16 -104 Z" fill="#1d1d1f"/>
+   <circle cx="-5" cy="-100" r="2.5" fill="#1d1d1f"/><circle cx="5" cy="-100" r="2.5" fill="#1d1d1f"/><path d="M-6 -92 Q0 -87 6 -92" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+  <g transform="translate(908,250)">
+   <rect x="-9" y="-40" width="9" height="40" rx="4" fill="#3a3a46"/><rect x="2" y="-40" width="9" height="40" rx="4" fill="#3a3a46"/>
+   <rect x="-18" y="-84" width="36" height="48" rx="11" fill="#1f8a5b"/>
+   <g class="wave"><rect x="11" y="-118" width="8" height="34" rx="4" fill="#8a5a34"/></g>
+   <circle cx="0" cy="-100" r="16" fill="#8a5a34"/>
+   <path d="M-16 -104 Q-14 -121 2 -119 Q17 -118 17 -104 Q8 -112 -16 -104 Z" fill="#2b1a10"/>
+   <circle cx="-5" cy="-100" r="2.5" fill="#1d1d1f"/><circle cx="5" cy="-100" r="2.5" fill="#1d1d1f"/><path d="M-6 -92 Q0 -87 6 -92" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+  <g transform="translate(966,250)">
+   <rect x="-9" y="-40" width="9" height="40" rx="4" fill="#24303f"/><rect x="2" y="-40" width="9" height="40" rx="4" fill="#24303f"/>
+   <rect x="-18" y="-84" width="36" height="48" rx="11" fill="#ffd34d"/>
+   <g class="wave"><rect x="11" y="-118" width="8" height="34" rx="4" fill="#b07848"/></g>
+   <circle cx="0" cy="-100" r="16" fill="#b07848"/>
+   <path d="M-16 -104 Q-14 -121 2 -119 Q17 -118 17 -104 Q8 -112 -16 -104 Z" fill="#1d1d1f"/>
+   <circle cx="-5" cy="-100" r="2.5" fill="#1d1d1f"/><circle cx="5" cy="-100" r="2.5" fill="#1d1d1f"/><path d="M-6 -92 Q0 -87 6 -92" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+  <g transform="translate(1024,250)">
+   <rect x="-9" y="-40" width="9" height="40" rx="4" fill="#1d1d1f"/><rect x="2" y="-40" width="9" height="40" rx="4" fill="#1d1d1f"/>
+   <rect x="-18" y="-84" width="36" height="48" rx="11" fill="#9b3fc2"/>
+   <g class="wave"><rect x="11" y="-118" width="8" height="34" rx="4" fill="#7a4a2a"/></g>
+   <circle cx="0" cy="-100" r="16" fill="#7a4a2a"/>
+   <path d="M-16 -104 Q-14 -121 2 -119 Q17 -118 17 -104 Q8 -112 -16 -104 Z" fill="#2b1a10"/>
+   <circle cx="-5" cy="-100" r="2.5" fill="#1d1d1f"/><circle cx="5" cy="-100" r="2.5" fill="#1d1d1f"/><path d="M-6 -92 Q0 -87 6 -92" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+  <g transform="translate(560,30)">
+   <rect x="0" y="0" width="270" height="56" rx="28" fill="#fff"/>
+   <path d="M230 50 L285 86 L190 54 Z" fill="#fff"/>
+   <text x="135" y="37" font-family="T" font-weight="800" font-size="24" fill="#C8102E" text-anchor="middle">ஜாலி ட்ரிப்!</text>
+  </g>
+ </g>
+`,
 village: `
  <!-- empty village bus stop: no bus -->
  <g>
