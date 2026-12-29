@@ -520,6 +520,83 @@ elderly: `
   </g>
  </g>
 `,
+airport: `
+ <!-- airport terminal -->
+ <g>
+  <rect x="10" y="110" width="260" height="140" rx="6" fill="#d8e6f2"/>
+  <path d="M0 116 Q140 70 280 116 Z" fill="#4a6a8a"/>
+  <g fill="#7fb2e0"><rect x="28" y="130" width="50" height="70" rx="4"/><rect x="88" y="130" width="50" height="70" rx="4"/><rect x="148" y="130" width="50" height="70" rx="4"/><rect x="208" y="130" width="50" height="70" rx="4"/></g>
+  <rect x="112" y="205" width="56" height="45" fill="#5b7fa3"/><path d="M140 205 V250" stroke="#d8e6f2" stroke-width="3"/>
+  <rect x="60" y="50" width="160" height="34" rx="6" fill="#1d1d1f"/>
+  <text x="140" y="74" font-family="DejaVu Sans" font-weight="bold" font-size="19" fill="#ffd34d" text-anchor="middle">AIRPORT</text>
+  <rect x="236" y="40" width="22" height="70" fill="#9fb4c8"/><rect x="226" y="22" width="42" height="22" rx="5" fill="#4a6a8a"/>
+  <!-- generic plane landing -->
+  <g transform="translate(300,18) rotate(8)">
+   <path d="M0 20 Q0 10 14 10 L110 10 Q126 12 132 20 Q126 28 110 30 L14 30 Q0 30 0 20 Z" fill="#fff"/>
+   <path d="M50 18 L80 -10 L92 -10 L76 18 Z M50 24 L80 50 L92 50 L76 24 Z M6 18 L0 -4 L12 -4 L22 14 Z" fill="#C8102E"/>
+   <g fill="#7fb2e0"><circle cx="30" cy="18" r="2.5"/><circle cx="40" cy="18" r="2.5"/><circle cx="96" cy="18" r="2.5"/><circle cx="106" cy="18" r="2.5"/></g>
+  </g>
+ </g>
+ <!-- hometown house with New Year stars -->
+ <g>
+  <path d="M800 140 L935 50 L1070 140 Z" fill="#8a3b2b"/>
+  <rect x="820" y="140" width="230" height="110" fill="#fff3d6"/>
+  <rect x="915" y="175" width="44" height="75" rx="4" fill="#C8102E"/>
+  <rect x="845" y="165" width="44" height="40" rx="4" fill="#7fb2e0"/><rect x="985" y="165" width="44" height="40" rx="4" fill="#7fb2e0"/>
+  <path d="M845 185 H889 M867 165 V205 M985 185 H1029 M1007 165 V205" stroke="#fff3d6" stroke-width="4"/>
+  <path d="M890 250 Q937 236 984 250" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="4 5"/>
+  <path d="M780 40 l4 -10 4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 Z M1050 30 l3 -7 3 7 7 3 -7 3 -3 7 -3 -7 -7 3 Z" fill="#ffd34d"/>
+  <text x="935" y="128" font-family="T" font-weight="800" font-size="26" fill="#fff" text-anchor="middle">வீடு</text>
+ </g>
+ <!-- traveller from abroad with suitcase walks to taxi -->
+ <g class="walk"><g transform="translate(150,250)"><g class="fadeboy">
+  <rect x="-80" y="-64" width="48" height="64" rx="8" fill="#5b4a8a" stroke="#3b2e60" stroke-width="3"/>
+  <path d="M-70 -64 V0 M-42 -64 V0" stroke="#3b2e60" stroke-width="3"/>
+  <rect x="-66" y="-46" width="20" height="12" rx="2" fill="#ffd34d"/>
+  <circle cx="-70" cy="2" r="5" fill="#1d1d1f"/><circle cx="-42" cy="2" r="5" fill="#1d1d1f"/>
+  <path d="M-38 -64 L-12 -78" stroke="#1d1d1f" stroke-width="4"/>
+  <g class="legA"><rect x="-10" y="-44" width="11" height="44" rx="4" fill="#2b3a55"/></g>
+  <g class="legB"><rect x="2" y="-44" width="11" height="44" rx="4" fill="#1f2b40"/></g>
+  <rect x="-21" y="-92" width="42" height="52" rx="12" fill="#f2f2f2"/>
+  <path d="M-21 -92 L0 -70 L21 -92" stroke="#2a6fdb" stroke-width="5" fill="none"/>
+  <g class="arm"><rect x="-20" y="-86" width="9" height="36" rx="4" fill="#9a6238"/></g>
+  <circle cx="2" cy="-110" r="18" fill="#9a6238"/>
+  <path d="M-16 -114 Q-14 -132 4 -130 Q20 -128 20 -114 Q10 -122 -16 -114 Z" fill="#1d1d1f"/>
+  <rect x="2" y="-115" width="18" height="7" rx="3" fill="#1d1d1f"/>
+  <path d="M6 -101 Q11 -98 15 -102" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+ </g></g></g>
+ <!-- arrives home: traveller and mother waving -->
+ <g class="home">
+  <g transform="translate(905,250)">
+   <rect x="-92" y="-64" width="48" height="64" rx="8" fill="#5b4a8a" stroke="#3b2e60" stroke-width="3"/>
+   <rect x="-10" y="-44" width="11" height="44" rx="4" fill="#2b3a55"/><rect x="2" y="-44" width="11" height="44" rx="4" fill="#1f2b40"/>
+   <rect x="-21" y="-92" width="42" height="52" rx="12" fill="#f2f2f2"/>
+   <path d="M-21 -92 L0 -70 L21 -92" stroke="#2a6fdb" stroke-width="5" fill="none"/>
+   <g class="wave"><rect x="15" y="-124" width="9" height="38" rx="4" fill="#9a6238"/></g>
+   <circle cx="0" cy="-110" r="18" fill="#9a6238"/>
+   <path d="M-18 -114 Q-16 -132 0 -130 Q18 -128 18 -114 Q4 -122 -18 -114 Z" fill="#1d1d1f"/>
+   <circle cx="-6" cy="-110" r="2.5" fill="#1d1d1f"/><circle cx="6" cy="-110" r="2.5" fill="#1d1d1f"/>
+   <path d="M-6 -99 Q0 -94 6 -99" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+  <g transform="translate(1010,250)">
+   <rect x="-8" y="-40" width="9" height="40" rx="4" fill="#7a4a2a"/><rect x="2" y="-40" width="9" height="40" rx="4" fill="#6a3e22"/>
+   <path d="M-22 -86 Q-26 -40 -24 -12 L24 -12 Q26 -40 22 -86 Z" fill="#C8102E"/>
+   <path d="M-22 -86 L22 -40" stroke="#ffd34d" stroke-width="6"/><path d="M-24 -18 H24" stroke="#ffd34d" stroke-width="5"/>
+   <g class="wave"><rect x="14" y="-118" width="9" height="34" rx="4" fill="#8a5a34"/></g>
+   <circle cx="0" cy="-104" r="17" fill="#8a5a34"/>
+   <path d="M-17 -106 Q-15 -124 0 -123 Q16 -122 17 -106 Q6 -114 -17 -106 Z" fill="#3a3a3a"/>
+   <circle cx="-15" cy="-112" r="8" fill="#3a3a3a"/>
+   <circle cx="0" cy="-112" r="2" fill="#C8102E"/>
+   <circle cx="-6" cy="-104" r="2.5" fill="#1d1d1f"/><circle cx="6" cy="-104" r="2.5" fill="#1d1d1f"/>
+   <path d="M-5 -96 Q0 -92 5 -96" stroke="#1d1d1f" stroke-width="2.5" fill="none"/>
+  </g>
+  <g transform="translate(560,40)">
+   <rect x="0" y="0" width="300" height="56" rx="28" fill="#fff"/>
+   <path d="M255 50 L300 80 L220 54 Z" fill="#fff"/>
+   <text x="150" y="37" font-family="T" font-weight="800" font-size="24" fill="#C8102E" text-anchor="middle">ஊருக்கு வந்தாச்சு!</text>
+  </g>
+ </g>
+`,
 student: `
  <!-- hostel -->
  <g>
